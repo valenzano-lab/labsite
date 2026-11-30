@@ -52,11 +52,6 @@ We are a team of international scientists working to answer open questions in ev
 **[Priti Malik Devi](pdevi.qmd)** studies the impact of infection and infectious diseases on the microbiome.
 </figure>
 
-<figure class="person">
-<img src="files/pictures/people/KSiniuk_s.jpg" alt="Kanstantsin Siniuk" />
-**[Kanstantsin Siniuk](ksiniuk.qmd)** is a molecular biologist with a medical background, interested in how DNA damage repair interacts with transcription and metabolism in the pathophysiology of aging and age-related rare familial syndromes, like amyotrophic lateral sclerosis (ALS).
-</figure>
-
 ## Graduate Students
 
 <figure class="person">
@@ -77,4 +72,9 @@ We are a team of international scientists working to answer open questions in ev
 <figure class="person">
 <img src="files/pictures/people/RBG_s.jpg" alt="Ruchitha Byrohalli" />
 **Ruchitha Byrohalli** studies how wild killifish populations adapt to their environment, exploring the role of hybridization in adaptation, speciation, and aging.
+</figure>
+
+<figure class="person">
+<img src="files/pictures/people/HSHsou_crop_s.jpg" alt="Hao-Hsiang Hsu" />
+**Hao-Hsiang Hsu** studies the role of DNA polymerases in aging.
 </figure>
