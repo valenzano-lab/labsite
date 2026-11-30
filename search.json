@@ -130,42 +130,119 @@
     "href": "people.html#postdocs",
     "title": "People",
     "section": "Postdocs",
-    "text": "Postdocs\n\n Silvia Cattelan studies male reproductive aging in turquoise killifish. Silvia is an experimental biologist performing experiments in captive killifish cohorts.\n\n\n Alina Ryabova studies immune aging in killifish. Alina is an experimental biologist using omics technologies to understand co-evolution between gut microbiome and immune system during aging.\n\n\n Flávio Costa is a microbiologist and his work unravels the interaction between the gut microbiome and aging in turquoise killifish.\n\n\n Siqi Liu is a microbiologist with a focus on microbial genomics and evolution.\n\n\n Priti Malik Devi studies the impact of infection and infectious diseases on the microbiome.\n\n\n Kanstantsin Siniuk is a molecular biologist with a medical background, interested in how DNA damage repair interacts with transcription and metabolism in the pathophysiology of aging and age-related rare familial syndromes, like amyotrophic lateral sclerosis (ALS)."
+    "text": "Postdocs\n\n Silvia Cattelan studies male reproductive aging in turquoise killifish. Silvia is an experimental biologist performing experiments in captive killifish cohorts.\n\n\n Alina Ryabova studies immune aging in killifish. Alina is an experimental biologist using omics technologies to understand co-evolution between gut microbiome and immune system during aging.\n\n\n Flávio Costa is a microbiologist and his work unravels the interaction between the gut microbiome and aging in turquoise killifish.\n\n\n Siqi Liu is a microbiologist with a focus on microbial genomics and evolution.\n\n\n Priti Malik Devi studies the impact of infection and infectious diseases on the microbiome."
   },
   {
     "objectID": "people.html#graduate-students",
     "href": "people.html#graduate-students",
     "title": "People",
     "section": "Graduate Students",
-    "text": "Graduate Students\n\n Jens Seidel is interested in the interplay between immune aging and microbiome composition in killifish and mice. He develops molecular methods to study how the host immune system shapes the commensal microbiome. Jens’ work involves molecular biology, genome editing, and genomics.\n\n\n Martin Bagic develops numerical models of genome evolution, exploring how demography and ecology shape the evolution of genetic variants that cause aging across species in nature.\n\n\n Sam Kean studies how microbiota establish themselves, persist, and change in composition throughout host life. Sam’s work involves fieldwork, genomics, bioinformatics, and microbiology.\n\n\n Ruchitha Byrohalli studies how wild killifish populations adapt to their environment, exploring the role of hybridization in adaptation, speciation, and aging."
+    "text": "Graduate Students\n\n Jens Seidel is interested in the interplay between immune aging and microbiome composition in killifish and mice. He develops molecular methods to study how the host immune system shapes the commensal microbiome. Jens’ work involves molecular biology, genome editing, and genomics.\n\n\n Martin Bagic develops numerical models of genome evolution, exploring how demography and ecology shape the evolution of genetic variants that cause aging across species in nature.\n\n\n Sam Kean studies how microbiota establish themselves, persist, and change in composition throughout host life. Sam’s work involves fieldwork, genomics, bioinformatics, and microbiology.\n\n\n Ruchitha Byrohalli studies how wild killifish populations adapt to their environment, exploring the role of hybridization in adaptation, speciation, and aging.\n\n\n Hao-Hsiang Hsu studies the role of DNA polymerases in aging."
   },
   {
-    "objectID": "ksiniuk.html",
-    "href": "ksiniuk.html",
-    "title": "Kanstantsin Siniuk",
+    "objectID": "join.html",
+    "href": "join.html",
+    "title": "Join Us",
     "section": "",
-    "text": "Kanstantsin Siniuk is a molecular biologist with a medical background and practical expertise in microscopy, automated image analysis, CRISPR/Cas genome editing and molecular evolution. He is interested in understanding how DNA damage repair interacts with transcription and metabolism in the context of cancer development, aging and rare familial syndromes, like amyotrophic lateral sclerosis (ALS). In the Valenzano Lab he uses CRISPR/Cas9 genome editing to generate a novel model of ALS in order to dissect how DNA repeat expansion drives ALS pathology."
+    "text": "We always accept applications for the roles below from talented and motivated individuals interested in joining our team.\nWe warmly encourage applications from candidates with a background in physics, mathematics, or other quantitative sciences interested in evolutionary biology and the biology of aging.\n\nPostdoctoral Researchers\nPostdoc in Evolutionary Genomics and Aging\nCandidates with expertise in population genetics, quantitative genetics, computational biology, or functional genomics are welcome to apply. The lab works across evolutionary genomics, comparative biology, and the genetics of lifespan variation, using sequence analysis, simulation, and statistical modeling.\nPostdoc in Host-Microbiome and Immune Aging\nCandidates with a background in molecular biology, cell culture, or animal physiology are welcome to apply. The lab investigates host-microbiome interactions, immune aging, and tissue homeostasis in turquoise killifish, using approaches that include microscopy, cytometry, and genome editing.\n\n\nPhD Student\nPhD in Experimental Evolution and Aging\nCandidates interested in experimental evolution and the biology of aging in microbes are welcome to apply. Projects in the lab combine cytometry, genomics, statistical genetics, and modeling. A background in biology, physics, bioinformatics, or a related quantitative field is suitable.\n\n\nMaster Students\nWe are always open to applications from ambitious, hard-working, and curious Master students. If you are interested in doing your Master thesis project with us, please contact us with your CV and a 1–2 page motivation letter in English.\n\n\n\n\nHow to apply: Contact us directly at nicole.wolf@leibniz-fli.de. Please include your CV, contacts for at least two referees, and a 1–2 page background statement."
   },
   {
-    "objectID": "ksiniuk.html#bio",
-    "href": "ksiniuk.html#bio",
-    "title": "Kanstantsin Siniuk",
+    "objectID": "fcosta.html",
+    "href": "fcosta.html",
+    "title": "Flávio Costa",
     "section": "",
-    "text": "Kanstantsin Siniuk is a molecular biologist with a medical background and practical expertise in microscopy, automated image analysis, CRISPR/Cas genome editing and molecular evolution. He is interested in understanding how DNA damage repair interacts with transcription and metabolism in the context of cancer development, aging and rare familial syndromes, like amyotrophic lateral sclerosis (ALS). In the Valenzano Lab he uses CRISPR/Cas9 genome editing to generate a novel model of ALS in order to dissect how DNA repeat expansion drives ALS pathology."
+    "text": "Flávio Costa is a microbiologist focused on unraveling the interaction between the gut microbiome and aging in Nothobranchius furzeri. His background spans microbiomes in animals and soil, metal resistance in bacteria, and microbial genomics. At the Valenzano Lab he applies culturomics and metagenomic approaches to understand how microbial communities change across the killifish lifespan and how those changes feed back on host physiology."
   },
   {
-    "objectID": "ksiniuk.html#education",
-    "href": "ksiniuk.html#education",
-    "title": "Kanstantsin Siniuk",
+    "objectID": "fcosta.html#bio",
+    "href": "fcosta.html#bio",
+    "title": "Flávio Costa",
+    "section": "",
+    "text": "Flávio Costa is a microbiologist focused on unraveling the interaction between the gut microbiome and aging in Nothobranchius furzeri. His background spans microbiomes in animals and soil, metal resistance in bacteria, and microbial genomics. At the Valenzano Lab he applies culturomics and metagenomic approaches to understand how microbial communities change across the killifish lifespan and how those changes feed back on host physiology."
+  },
+  {
+    "objectID": "fcosta.html#education",
+    "href": "fcosta.html#education",
+    "title": "Flávio Costa",
     "section": "Education",
-    "text": "Education\nFriedrich Schiller University Jena | Jena, Germany\nPh.D. in Cellular Biology | 2015 – 2021\nFriedrich Schiller University Jena | Jena, Germany\nM.Sc. in Molecular Medicine | 2014 – 2015\nBelarusian State Medical University | Minsk, Belarus\nMD in Preventive Medicine and Epidemiology | 2007 – 2013"
+    "text": "Education\nFriedrich Schiller University Jena | Jena, Germany\nPh.D. in Microbiology | March 2018 – October 2023\nCatholic University of Brasília | Brasília, Brazil\nMaster’s Degree in Genomic Sciences and Biotechnology | February 2014 – February 2016\nCatholic University of Brasília | Brasília, Brazil\nBachelor’s Degree in Biological Sciences | August 2010 – December 2013"
   },
   {
-    "objectID": "ksiniuk.html#experience",
-    "href": "ksiniuk.html#experience",
-    "title": "Kanstantsin Siniuk",
+    "objectID": "fcosta.html#experience",
+    "href": "fcosta.html#experience",
+    "title": "Flávio Costa",
     "section": "Experience",
-    "text": "Experience\nLeibniz Institute on Aging | Postdoc, Valenzano Group | 2026 – Present\nLeibniz Institute on Aging | Postdoc, Hoffmann Group | 2023 – 2025\nLeibniz Institute on Aging | Postdoc, Pospiech Group | 2020 – 2023\nLeibniz Institute on Aging | Researcher, Wang Group | 2014 – 2020\nBelarusian Republican Center for Epidemiology and Microbiology | Full-time Researcher, Titov Group | 2013 – 2014\nBelarusian Republican Center for Epidemiology and Microbiology | Part-time Researcher, Titov Group | 2010 – 2013"
+    "text": "Experience\nLeibniz Institute on Aging | Postdoc | January 2024 – Present\nFriedrich Schiller University Jena / Max Planck Institute for Biogeochemistry | PhD Researcher | March 2018 – October 2023\nCatholic University of Brasília | Scientific Staff | September 2011 – June 2017"
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Lab Blog",
+    "section": "",
+    "text": "Why does the aging microbiome lose its balance?\n\n\n\n\n\n\nmicrobiome\n\n\nimmune-aging\n\n\nreview\n\n\n\nA new Unsolved Mystery in PLOS Biology asks why host-associated microbial communities, stable for most of life, collapse during aging. Our answer: the immune system stops doing the work of keeping the community in shape.\n\n\n\n\n\nMay 28, 2026\n\n\nDario Valenzano\n\n\n\n\n\n\n\n\n\n\n\n\nCover story in Nature Aging: immune aging in turquoise killifish\n\n\n\n\n\n\npublication\n\n\nimmunology\n\n\nkillifish\n\n\n\nOur study on spontaneous immune aging in turquoise killifish appears on the cover of Nature Aging.\n\n\n\n\n\nMar 26, 2026\n\n\nDario Valenzano\n\n\n\n\n\n\n\n\n\n\n\n\n2026 Killifish expedition in the Gonarezhou National Park\n\n\n\n\n\n\nfield-work\n\n\ngonarezhou\n\n\nkillifish\n\n\n\nA report from our latest field season in Zimbabwe: five years of longitudinal population sampling, independent field sequencing, and new conservation collaborations.\n\n\n\n\n\nMar 21, 2026\n\n\nDario Valenzano\n\n\n\n\n\n\n\n\n\n\n\n\nLaunching the new lab site\n\n\n\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nMar 21, 2026\n\n\nDario Valenzano\n\n\n\n\n\n\n\n\n\n\n\n\nAsking questions after a seminar — a practical guide\n\n\n\n\n\n\nscience culture\n\n\ntraining\n\n\n\n\n\n\n\n\n\nAug 23, 2023\n\n\nDario Valenzano\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "aryabova.html",
+    "href": "aryabova.html",
+    "title": "Alina Ryabova",
+    "section": "",
+    "text": "Alina Ryabova is a molecular biologist studying the lifelong crosstalk between killifish immunity and the gut microbiome. Her research examines how the adaptive immune system and microbial communities co-evolve during aging, using omics technologies to connect immune senescence to changes in microbiome composition."
+  },
+  {
+    "objectID": "aryabova.html#bio",
+    "href": "aryabova.html#bio",
+    "title": "Alina Ryabova",
+    "section": "",
+    "text": "Alina Ryabova is a molecular biologist studying the lifelong crosstalk between killifish immunity and the gut microbiome. Her research examines how the adaptive immune system and microbial communities co-evolve during aging, using omics technologies to connect immune senescence to changes in microbiome composition."
+  },
+  {
+    "objectID": "aryabova.html#education",
+    "href": "aryabova.html#education",
+    "title": "Alina Ryabova",
+    "section": "Education",
+    "text": "Education\nRussian Anti-Plague Research Institute “Microbe” | Saratov, Russia\nPh.D. in Epidemiology | 2014\nSaratov State University | Saratov, Russia\nB.S./M.S. in Zoology | 2003 – 2009"
+  },
+  {
+    "objectID": "aryabova.html#experience",
+    "href": "aryabova.html#experience",
+    "title": "Alina Ryabova",
+    "section": "Experience",
+    "text": "Experience\nLeibniz Institute on Aging | Postdoc | September 2022 – Present\nNational Medical Research Center for Endocrinology | Senior Researcher | 2020 – 2022\nKazan Federal University, Extreme Biology Laboratory | Researcher | 2015 – 2020\nRussian Anti-Plague Research Institute “Microbe” | Junior Researcher | 2010 – 2015"
+  },
+  {
+    "objectID": "dario.html",
+    "href": "dario.html",
+    "title": "Dario Riccardo Valenzano",
+    "section": "",
+    "text": "I am a professor at the Friedrich Schiller University in Jena (Germany) and the Scientific Director of the Leibniz Institute on Aging (Fritz-Lipmann Institute), where I also coordinate the research focus on Microbiome and Aging.\nI am an evolutionary biologist and I study why we age. In my group we investigate how evolution shapes life history traits across species in nature. We apply an evolutionary and ecological perspective to the study of host-microbiome interactions in the context of health, disease and aging. Our work is at the confluence of evolutionary theory, ecology, genomics, and animal physiology. We employ statistical modeling, experimental biology, and field work to answer open questions and help develop interventions to improve biomedical resilience."
+  },
+  {
+    "objectID": "dario.html#bio",
+    "href": "dario.html#bio",
+    "title": "Dario Riccardo Valenzano",
+    "section": "",
+    "text": "I am a professor at the Friedrich Schiller University in Jena (Germany) and the Scientific Director of the Leibniz Institute on Aging (Fritz-Lipmann Institute), where I also coordinate the research focus on Microbiome and Aging.\nI am an evolutionary biologist and I study why we age. In my group we investigate how evolution shapes life history traits across species in nature. We apply an evolutionary and ecological perspective to the study of host-microbiome interactions in the context of health, disease and aging. Our work is at the confluence of evolutionary theory, ecology, genomics, and animal physiology. We employ statistical modeling, experimental biology, and field work to answer open questions and help develop interventions to improve biomedical resilience."
+  },
+  {
+    "objectID": "dario.html#education",
+    "href": "dario.html#education",
+    "title": "Dario Riccardo Valenzano",
+    "section": "Education",
+    "text": "Education\nScuola Normale Superiore | Pisa, Italy\nPh.D. in Neuroscience | January 2003 – April 2006\nUniversity of Pisa and Scuola Normale Superiore | Pisa, Italy\nM.Sc. in Biological Sciences | September 1996 – October 2001"
+  },
+  {
+    "objectID": "dario.html#academic-appointments",
+    "href": "dario.html#academic-appointments",
+    "title": "Dario Riccardo Valenzano",
+    "section": "Academic Appointments",
+    "text": "Academic Appointments\nCluster of Excellence — Balance of the Microverse (FSU) | Jena, Germany\nPrincipal Investigator | since April 2023\nFriedrich Schiller University (FSU) | Jena, Germany\nFull Professor in Functional Host-Microbiome Interactions | since July 2021\nLeibniz Institute on Aging, Fritz Lipmann Institute | Jena, Germany\nSenior Researcher | since July 2021"
+  },
+  {
+    "objectID": "dario.html#teaching",
+    "href": "dario.html#teaching",
+    "title": "Dario Riccardo Valenzano",
+    "section": "Teaching",
+    "text": "Teaching\nPopulation Genetics | May 2021, University of Cologne, Germany\nBiology of Aging | July–August 2023, MBL Summer Course, Woods Hole, USA\nEvolutionary Biology of Aging | January 2026, Friedrich Schiller University, Jena, Germany"
   },
   {
     "objectID": "index.html",
@@ -215,111 +292,6 @@
     "title": "Valenzano Lab",
     "section": "Ecology and Evolution of killifish in nature",
     "text": "Ecology and Evolution of killifish in nature\n\nOur primary field site is the Gonarezhou National Park in Zimbabwe, which hosts natural populations of turquoise killifish in seasonal pools that evaporate each dry season. We study how demography, ecology, and predation shape killifish evolution in the wild, sampling genetics, gut and environmental microbiota (via eDNA), and aging biomarkers directly from living populations. In collaboration with the Gonarezhou Conservation Trust, we conduct molecular work on site, including Nanopore sequencing directly in the field."
-  },
-  {
-    "objectID": "dario.html",
-    "href": "dario.html",
-    "title": "Dario Riccardo Valenzano",
-    "section": "",
-    "text": "I am a professor at the Friedrich Schiller University in Jena (Germany) and the Scientific Director of the Leibniz Institute on Aging (Fritz-Lipmann Institute), where I also coordinate the research focus on Microbiome and Aging.\nI am an evolutionary biologist and I study why we age. In my group we investigate how evolution shapes life history traits across species in nature. We apply an evolutionary and ecological perspective to the study of host-microbiome interactions in the context of health, disease and aging. Our work is at the confluence of evolutionary theory, ecology, genomics, and animal physiology. We employ statistical modeling, experimental biology, and field work to answer open questions and help develop interventions to improve biomedical resilience."
-  },
-  {
-    "objectID": "dario.html#bio",
-    "href": "dario.html#bio",
-    "title": "Dario Riccardo Valenzano",
-    "section": "",
-    "text": "I am a professor at the Friedrich Schiller University in Jena (Germany) and the Scientific Director of the Leibniz Institute on Aging (Fritz-Lipmann Institute), where I also coordinate the research focus on Microbiome and Aging.\nI am an evolutionary biologist and I study why we age. In my group we investigate how evolution shapes life history traits across species in nature. We apply an evolutionary and ecological perspective to the study of host-microbiome interactions in the context of health, disease and aging. Our work is at the confluence of evolutionary theory, ecology, genomics, and animal physiology. We employ statistical modeling, experimental biology, and field work to answer open questions and help develop interventions to improve biomedical resilience."
-  },
-  {
-    "objectID": "dario.html#education",
-    "href": "dario.html#education",
-    "title": "Dario Riccardo Valenzano",
-    "section": "Education",
-    "text": "Education\nScuola Normale Superiore | Pisa, Italy\nPh.D. in Neuroscience | January 2003 – April 2006\nUniversity of Pisa and Scuola Normale Superiore | Pisa, Italy\nM.Sc. in Biological Sciences | September 1996 – October 2001"
-  },
-  {
-    "objectID": "dario.html#academic-appointments",
-    "href": "dario.html#academic-appointments",
-    "title": "Dario Riccardo Valenzano",
-    "section": "Academic Appointments",
-    "text": "Academic Appointments\nCluster of Excellence — Balance of the Microverse (FSU) | Jena, Germany\nPrincipal Investigator | since April 2023\nFriedrich Schiller University (FSU) | Jena, Germany\nFull Professor in Functional Host-Microbiome Interactions | since July 2021\nLeibniz Institute on Aging, Fritz Lipmann Institute | Jena, Germany\nSenior Researcher | since July 2021"
-  },
-  {
-    "objectID": "dario.html#teaching",
-    "href": "dario.html#teaching",
-    "title": "Dario Riccardo Valenzano",
-    "section": "Teaching",
-    "text": "Teaching\nPopulation Genetics | May 2021, University of Cologne, Germany\nBiology of Aging | July–August 2023, MBL Summer Course, Woods Hole, USA\nEvolutionary Biology of Aging | January 2026, Friedrich Schiller University, Jena, Germany"
-  },
-  {
-    "objectID": "aryabova.html",
-    "href": "aryabova.html",
-    "title": "Alina Ryabova",
-    "section": "",
-    "text": "Alina Ryabova is a molecular biologist studying the lifelong crosstalk between killifish immunity and the gut microbiome. Her research examines how the adaptive immune system and microbial communities co-evolve during aging, using omics technologies to connect immune senescence to changes in microbiome composition."
-  },
-  {
-    "objectID": "aryabova.html#bio",
-    "href": "aryabova.html#bio",
-    "title": "Alina Ryabova",
-    "section": "",
-    "text": "Alina Ryabova is a molecular biologist studying the lifelong crosstalk between killifish immunity and the gut microbiome. Her research examines how the adaptive immune system and microbial communities co-evolve during aging, using omics technologies to connect immune senescence to changes in microbiome composition."
-  },
-  {
-    "objectID": "aryabova.html#education",
-    "href": "aryabova.html#education",
-    "title": "Alina Ryabova",
-    "section": "Education",
-    "text": "Education\nRussian Anti-Plague Research Institute “Microbe” | Saratov, Russia\nPh.D. in Epidemiology | 2014\nSaratov State University | Saratov, Russia\nB.S./M.S. in Zoology | 2003 – 2009"
-  },
-  {
-    "objectID": "aryabova.html#experience",
-    "href": "aryabova.html#experience",
-    "title": "Alina Ryabova",
-    "section": "Experience",
-    "text": "Experience\nLeibniz Institute on Aging | Postdoc | September 2022 – Present\nNational Medical Research Center for Endocrinology | Senior Researcher | 2020 – 2022\nKazan Federal University, Extreme Biology Laboratory | Researcher | 2015 – 2020\nRussian Anti-Plague Research Institute “Microbe” | Junior Researcher | 2010 – 2015"
-  },
-  {
-    "objectID": "blog.html",
-    "href": "blog.html",
-    "title": "Lab Blog",
-    "section": "",
-    "text": "Why does the aging microbiome lose its balance?\n\n\n\n\n\n\nmicrobiome\n\n\nimmune-aging\n\n\nreview\n\n\n\nA new Unsolved Mystery in PLOS Biology asks why host-associated microbial communities, stable for most of life, collapse during aging. Our answer: the immune system stops doing the work of keeping the community in shape.\n\n\n\n\n\nMay 28, 2026\n\n\nDario Valenzano\n\n\n\n\n\n\n\n\n\n\n\n\nCover story in Nature Aging: immune aging in turquoise killifish\n\n\n\n\n\n\npublication\n\n\nimmunology\n\n\nkillifish\n\n\n\nOur study on spontaneous immune aging in turquoise killifish appears on the cover of Nature Aging.\n\n\n\n\n\nMar 26, 2026\n\n\nDario Valenzano\n\n\n\n\n\n\n\n\n\n\n\n\n2026 Killifish expedition in the Gonarezhou National Park\n\n\n\n\n\n\nfield-work\n\n\ngonarezhou\n\n\nkillifish\n\n\n\nA report from our latest field season in Zimbabwe: five years of longitudinal population sampling, independent field sequencing, and new conservation collaborations.\n\n\n\n\n\nMar 21, 2026\n\n\nDario Valenzano\n\n\n\n\n\n\n\n\n\n\n\n\nLaunching the new lab site\n\n\n\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nMar 21, 2026\n\n\nDario Valenzano\n\n\n\n\n\n\n\n\n\n\n\n\nAsking questions after a seminar — a practical guide\n\n\n\n\n\n\nscience culture\n\n\ntraining\n\n\n\n\n\n\n\n\n\nAug 23, 2023\n\n\nDario Valenzano\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "fcosta.html",
-    "href": "fcosta.html",
-    "title": "Flávio Costa",
-    "section": "",
-    "text": "Flávio Costa is a microbiologist focused on unraveling the interaction between the gut microbiome and aging in Nothobranchius furzeri. His background spans microbiomes in animals and soil, metal resistance in bacteria, and microbial genomics. At the Valenzano Lab he applies culturomics and metagenomic approaches to understand how microbial communities change across the killifish lifespan and how those changes feed back on host physiology."
-  },
-  {
-    "objectID": "fcosta.html#bio",
-    "href": "fcosta.html#bio",
-    "title": "Flávio Costa",
-    "section": "",
-    "text": "Flávio Costa is a microbiologist focused on unraveling the interaction between the gut microbiome and aging in Nothobranchius furzeri. His background spans microbiomes in animals and soil, metal resistance in bacteria, and microbial genomics. At the Valenzano Lab he applies culturomics and metagenomic approaches to understand how microbial communities change across the killifish lifespan and how those changes feed back on host physiology."
-  },
-  {
-    "objectID": "fcosta.html#education",
-    "href": "fcosta.html#education",
-    "title": "Flávio Costa",
-    "section": "Education",
-    "text": "Education\nFriedrich Schiller University Jena | Jena, Germany\nPh.D. in Microbiology | March 2018 – October 2023\nCatholic University of Brasília | Brasília, Brazil\nMaster’s Degree in Genomic Sciences and Biotechnology | February 2014 – February 2016\nCatholic University of Brasília | Brasília, Brazil\nBachelor’s Degree in Biological Sciences | August 2010 – December 2013"
-  },
-  {
-    "objectID": "fcosta.html#experience",
-    "href": "fcosta.html#experience",
-    "title": "Flávio Costa",
-    "section": "Experience",
-    "text": "Experience\nLeibniz Institute on Aging | Postdoc | January 2024 – Present\nFriedrich Schiller University Jena / Max Planck Institute for Biogeochemistry | PhD Researcher | March 2018 – October 2023\nCatholic University of Brasília | Scientific Staff | September 2011 – June 2017"
-  },
-  {
-    "objectID": "join.html",
-    "href": "join.html",
-    "title": "Join Us",
-    "section": "",
-    "text": "We always accept applications for the roles below from talented and motivated individuals interested in joining our team.\nWe warmly encourage applications from candidates with a background in physics, mathematics, or other quantitative sciences interested in evolutionary biology and the biology of aging.\n\nPostdoctoral Researchers\nPostdoc in Evolutionary Genomics and Aging\nCandidates with expertise in population genetics, quantitative genetics, computational biology, or functional genomics are welcome to apply. The lab works across evolutionary genomics, comparative biology, and the genetics of lifespan variation, using sequence analysis, simulation, and statistical modeling.\nPostdoc in Host-Microbiome and Immune Aging\nCandidates with a background in molecular biology, cell culture, or animal physiology are welcome to apply. The lab investigates host-microbiome interactions, immune aging, and tissue homeostasis in turquoise killifish, using approaches that include microscopy, cytometry, and genome editing.\n\n\nPhD Student\nPhD in Experimental Evolution and Aging\nCandidates interested in experimental evolution and the biology of aging in microbes are welcome to apply. Projects in the lab combine cytometry, genomics, statistical genetics, and modeling. A background in biology, physics, bioinformatics, or a related quantitative field is suitable.\n\n\nMaster Students\nWe are always open to applications from ambitious, hard-working, and curious Master students. If you are interested in doing your Master thesis project with us, please contact us with your CV and a 1–2 page motivation letter in English.\n\n\n\n\nHow to apply: Contact us directly at nicole.wolf@leibniz-fli.de. Please include your CV, contacts for at least two referees, and a 1–2 page background statement."
   },
   {
     "objectID": "pdevi.html",
