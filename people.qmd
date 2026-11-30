@@ -75,6 +75,6 @@ We are a team of international scientists working to answer open questions in ev
 </figure>
 
 <figure class="person">
-<img src="files/pictures/people/HSHsu_s.jpg" alt="Hao-Hsiang Hsu" />
+<img src="files/pictures/people/HSHsu_.jpg" alt="Hao-Hsiang Hsu" />
 **Hao-Hsiang Hsu** studies the role of DNA polymerases in aging.
 </figure>
